@@ -4,7 +4,7 @@ A fast HTTP client for Common Lisp
 
 |---------+----------------------------------------------|
 | source  | git:https://github.com/fukamachi/dexador.git |
-| commit  | 22f817f                                      |
+| commit  | 87b03f5                                      |
 | systems | dexador                                      |
 |---------+----------------------------------------------|
   
